@@ -27,7 +27,7 @@ Cada cuadro muestra una regla del sistema y lleva al caso completo.
 - **Vitrina Araucanía**: catálogo, reglas de compra y rediseño visual. 83 pruebas unitarias. [Código](https://github.com/BorBP/vitrina-araucania-digital) · [Demo](https://vitrina-araucania.vercel.app)
 - **GeoCattle**: modo espejo, reportes y registro de collares por USB. Equipo de tres, más del 80% de los commits. [Código](https://github.com/noagame/GeoCattle)
 - **Camport**: servidor, mapa, permisos y simulador. 48 pruebas y 92% de cobertura en el backend. [Código](https://github.com/BorBP/Proyecto-Integrado-Camport)
-- **Copiloto Digital**: API, base de datos, permisos e integración. Equipo de tres, repositorio privado. [Caso](https://boris-baier.vercel.app/proyectos/copiloto/)
+- **Copiloto Digital**: API, base de datos, permisos e integración. Equipo de tres. [Código](https://github.com/BorBP/copiloto-digital)
 - **Tutor Raspberry Pi**: asistente con un modelo de lenguaje local; configuré el modelo e hice la interfaz. [Código](https://github.com/BorBP/Proyecto_RaspberryPi)
 
 <sub>Portada basada en <a href="https://commons.wikimedia.org/wiki/File:Volcano_Llaima_with_Lake_Conguill%C3%ADo,_Conguill%C3%ADo_National_Park.jpg">Volcano Llaima with Lake Conguillío</a>, de Delahimalaya-alosandes. Se modificaron el cielo, el color y el encuadre, y se agregó texto; <code>hero.svg</code> y <code>hero-movil.svg</code> se comparten con la misma licencia, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>. Tipografía: <a href="https://github.com/sharanda/manrope">Manrope</a>, licencia OFL.</sub>
